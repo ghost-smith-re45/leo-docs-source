@@ -14,45 +14,48 @@ If you do not see your favorite editor on this list, please reach out on [github
 ## Sublime Text
 ![](./images/sublime.png)  
 Download the editor here: https://www.sublimetext.com/download.
+Leo support for Sublime's LSP plugin is provided through a language-server.
+### Install
 
-### Build
-
-1. Download the [leo-sublime-package](https://leo-lsp-packages.sfo2.digitaloceanspaces.com/sublime-package/next/LSP-leo.sublime-package).
-2. Install [package control](https://packagecontrol.io/installation).
-3. Install [LSP](https://packagecontrol.io/packages/LSP).
-4. Copy LSP-leo.sublime-package to `C:\Users\USER\AppData\Roaming\Sublime Text\Installed Packages`.
-
-(On some OSes, you may need to restart `Sublime Text` for changes to take effect.)
+1. Install [LSP](https://packagecontrol.io/packages/LSP) and [LSP-aleo-developer](https://packagecontrol.io/packages/LSP-aleo-developer) from Package Control.
+2. Restart Sublime.
 
 ### Usage
 
-Follow these steps to toggle the `Leo` syntax highlighter.
+Follow these steps to toggle the `Leo` syntax highlighting, hover, and tokens.
 
 1. Open `Sublime Text`.
-2. Select `Sublime Text` > `Preferences` > `Select Color Scheme...` > `leo`
-3. Select `View` > `Syntax` > `leo`
+2. From Preferences > Select Color Scheme... > LSP-aleo-developer
 
 ## VSCode
 ![](./images/vscode.png)
 Download the editor here: https://code.visualstudio.com/download.
 
-### Install from Marketplace (recommended)
+### Install
 
-Install the [leo language plugin](https://marketplace.visualstudio.com/items?itemName=aleohq.leo-language-features-extension) from VSCode marketplace.   
-The correct extension ID is `aleohq.leo-language-features-extension`.
+Install the [Aleo Developer Plugin](https://marketplace.visualstudio.com/items?itemName=aleohq.aleo-developer-extension) from VSCode marketplace.   
+The correct extension ID is `aleohq.aleo-developer-extension`.
 
-### Manual Install
+### Usage
 
-1. Download the [leo-language-features.vsix](https://leo-lsp-packages.sfo2.digitaloceanspaces.com/vscode-extension/next/leo-language-features.vsix).
-2. Run ```code --install-extension leo-language-features.vsix```.
+1. Open `VSCode`.
+2. From Preferences > Color Theme... > Aleo Theme
 
-Mirrored from the official VSCode [documentation](https://code.visualstudio.com/docs/editor/extension-marketplace#_install-from-a-vsix).
+[//]: # (### Manual Install)
+
+[//]: # ()
+[//]: # (1. Download the [leo-language-features.vsix]&#40;https://leo-lsp-packages.sfo2.digitaloceanspaces.com/vscode-extension/next/leo-language-features.vsix&#41;.)
+
+[//]: # (2. Run ```code --install-extension leo-language-features.vsix```.)
+
+[//]: # ()
+[//]: # (Mirrored from the official VSCode [documentation]&#40;https://code.visualstudio.com/docs/editor/extension-marketplace#_install-from-a-vsix&#41;.)
 
 ## Intellij
 
-[//]: # (![]&#40;./images/intellij.png&#41;)
+![](./images/intellij.png)
 Download the editor here: https://www.jetbrains.com/idea/download/.
 
-### Install from Marketplace
+### Install
 
-Install the [leo LSP plugin](https://plugins.jetbrains.com/plugin/19766-leo-lsp) from JetBrains marketplace.   
+Install the [Aleo Developer Plugin](https://plugins.jetbrains.com/plugin/19890-aleo-developer) from JetBrains marketplace.   
